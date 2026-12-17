@@ -775,7 +775,7 @@
 
         <div class="table-wrap">
           <table>
-            <caption>한도 초과분에 붙는 세금 (공제 여력이 남아 있지 않다고 가정)</caption>
+            <caption>한도 초과분에 붙는 세금 (남은 증여재산공제만 적용, 혼인·출산 공제는 제외)</caption>
             <thead><tr><th scope="col">증여액</th><th scope="col">과세표준</th><th scope="col">증여세</th><th scope="col">실효세율</th></tr></thead>
             <tbody id="out-l-tax"></tbody>
           </table>
@@ -1109,7 +1109,8 @@
     $("out-tax").textContent = won(g.finalTax);
     $("out-effrate").textContent = "실효세율 " + pct(g.effRate * 100, 2) + " (증여액 대비)";
     $("out-base-amount").textContent = won(g.taxableAmount) + (g.debt > 0 ? " (채무 " + wonShort(g.debt) + "원 차감)" : "");
-    $("out-deduct-limit").textContent = won(g.limit) + " · 남은 " + won(g.remain);
+    var leftAfter = Math.max(0, g.remain - g.deduct) + Math.max(0, g.marryRoom - g.marry);
+    $("out-deduct-limit").textContent = won(g.limit) + " · 이번 증여 후 여력 " + won(leftAfter);
     $("out-deduct").textContent = won(g.deduct);
     $("out-marry").textContent = i.marry ? won(g.marry) + " (남은 " + wonShort(g.marryRoom) + "원)" : "해당 없음";
     $("out-taxbase").textContent = won(g.base);
@@ -1232,7 +1233,9 @@
     $("out-real-int").textContent = won(a.realInt) + " (" + pct(a.rate * 100) + ")";
     $("out-diff").textContent = won(a.diff);
     $("out-diff-total").textContent = won(a.diffTotal) + " (" + a.years + "년)";
-    $("out-safe").textContent = wonShort(a.safeAmount) + "원 (약 " + wonShort(a.safeAmount) + ")";
+    var eok = Math.floor(a.safeAmount / 100000000);
+    var man = Math.round((a.safeAmount - eok * 100000000) / 10000);
+    $("out-safe").textContent = "약 " + eok + "억 " + comma(man) + "만 원 (국세청 안내 2억 1,700만 원)";
     $("out-room").textContent = a.room >= 0 ? won(a.room) : "−" + won(-a.room) + " 초과";
     var estTax = a.taxable ? calcTax(a.diff) : 0;
     $("out-loan-tax").textContent = a.taxable ? won(estTax * 0.97) : "0원 (비과세)";
