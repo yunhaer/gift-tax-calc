@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>증여세 계산기 · 가족 간 계좌이체 차용증 면제 한도 (2026)</title>
+<meta name="description" content="배우자 6억, 직계존속·직계비속 5천만 원(미성년 2천만 원), 기타친족 1천만 원의 10년 합산 공제와 혼인·출산 공제 1억, 누진세율 10~50%, 세대생략 할증, 신고세액공제 3%를 반영해 증여세를 계산합니다. 가족 간 계좌이체가 차용으로 인정되는 적정이자율 4.6%, 무이자 안전 한도 2억 1,700만 원과 이자 차액 증여세까지 확인하세요.">
+<meta name="keywords" content="증여세 계산기,증여재산공제,배우자 6억,직계존속 5천만원,미성년 2천만원,10년 합산,혼인공제 1억,출산공제,세대생략 할증,신고세액공제 3%,차용증,적정이자율 4.6%,무이자 2억 1700만원,가족 간 계좌이체 증여세">
+<meta name="author" content="증여세·차용증 계산기">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#2563eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://yunhaer.com/gift-tax-calc/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Cpath d='M18 40l10-10 7 7 13-13' stroke='%23fff' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<!-- Open Graph / SNS 공유 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="증여세·차용증 계산기">
+<meta property="og:title" content="증여세 · 차용증 면제 한도 계산기">
+<meta property="og:description" content="10년 합산 공제와 누진세율, 혼인·출산 공제, 적정이자율 4.6% 차용증 판정까지 한 화면에서 계산합니다.">
+<meta property="og:image" content="https://yunhaer.com/gift-tax-calc/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="증여세 · 차용증 면제 한도 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://yunhaer.com/gift-tax-calc/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="증여세 · 차용증 면제 한도 계산기">
+<meta name="twitter:description" content="10년 합산 공제와 누진세율, 혼인·출산 공제, 적정이자율 4.6% 차용증 판정까지 한 화면에서 계산합니다.">
+<meta name="twitter:image" content="https://yunhaer.com/gift-tax-calc/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "증여세 · 가족 간 차용증 면제 한도 계산기",
+      "url": "https://yunhaer.com/gift-tax-calc/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ko",
+      "description": "배우자 6억, 직계존속·직계비속 5천만 원(미성년 2천만 원), 기타친족 1천만 원의 10년 합산 공제와 혼인·출산 공제 1억, 누진세율 10~50%, 세대생략 할증, 신고세액공제 3%를 반영해 증여세를 계산합니다. 가족 간 계좌이체가 차용으로 인정되는 적정이자율 4.6%, 무이자 안전 한도 2억 1,700만 원과 이자 차액 증여세까지 확인하세요.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "관계별 증여재산공제 10년 합산 한도 자동 적용",
+        "혼인·출산 공제 1억 원 별도 반영",
+        "누진세율 10~50%와 세대생략 할증 30%·40%",
+        "신고세액공제 3%와 실효세율, 신고기한 안내",
+        "남은 면제 한도와 한도 초과분의 예상 세금",
+        "적정이자율 4.6% 기준 이자 차액·무이자 안전 한도 2억 1,700만 원 판정"
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "증여재산공제 한도는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "배우자 6억 원, 직계존속 5천만 원(미성년 수증자는 2천만 원), 직계비속 5천만 원, 기타친족(4촌 이내 혈족·3촌 이내 인척) 1천만 원입니다. 한 번 받을 때마다 새로 생기는 것이 아니라 10년간 합산한 누계 한도입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "부모가 각각 5천만 원씩 주면 1억까지 공제되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 공제는 증여자별이 아니라 그룹별이라, 직계존속(부모·조부모)에서 받은 금액을 합쳐 10년간 5천만 원(미성년 2천만 원)입니다. 다만 혼인신고일 전후 2년 이내이거나 자녀 출생 후 2년 이내 증여라면 1억 원을 별도로 더 공제받을 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "세율과 신고세액공제는 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "과세표준 1억 원 이하 10%, 5억 원 이하 20%, 10억 원 이하 30%, 30억 원 이하 40%, 30억 원 초과 50%의 누진세율에 누진공제를 적용합니다. 기한 내 신고하면 산출세액의 3%를 신고세액공제로 빼고, 세대를 건너뛴 증여는 30%(미성년 수혜자 40%)가 할증됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "차용증만 쓰면 증여세를 피할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 양식에 맞춘 차용증은 형식일 뿐이고 상환능력·적법한 차용증·실제 상환내역이 함께 입증되어야 합니다. 무이자로 빌리면 적정이자율 4.6%와의 차액이 연 1,000만 원 미만이어야 이자에 대한 증여세가 없고, 원금을 갚지 않으면 증여로 판단될 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무이자로 빌릴 수 있는 금액은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026년 적정이자율 4.6%로 계산한 연 이자가 1,000만 원이 되는 금액은 약 2억 1,739만 원이고, 국세청은 2억 1,700만 원으로 안내합니다. 차액이 1,000만 원을 넘으면 1,000만 원만 빼고 과세하는 것이 아니라 차액 전체가 증여재산가액이 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "증여세 신고기한은 언제인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "증여받은 날이 속하는 달의 말일부터 3개월입니다. 기한을 넘기면 무신고가산세 20%(부정행위 40%)와 납부지연가산세가 붙고 3% 신고세액공제도 받지 못합니다. 세액이 1천만 원을 넘으면 분납, 2천만 원을 넘으면 연부연납을 검토할 수 있습니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "yunhaer 도구 모음",
+          "item": "https://yunhaer.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "증여세·차용증 계산기",
+          "item": "https://yunhaer.com/gift-tax-calc/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  *,*::before,*::after{ box-sizing:border-box; }
+  :root{
+    --bg:#f4f6fb;
+    --bg-grad-1:#e8efff;
+    --bg-grad-2:#f7f9fd;
+    --card:#ffffff;
+    --card-soft:#f8fafc;
+    --text:#0f172a;
+    --text-soft:#334155;
+    --muted:#64748b;
+    --border:#e2e8f0;
+    --border-strong:#cbd5e1;
+    --primary:#2563eb;
+    --primary-dark:#1d4ed8;
+    --primary-soft:#eaf1ff;
+    --up:#dc2626;
+    --down:#2563eb;
+    --ok:#059669;
+    --ok-soft:#e7f7f0;
+    --warn:#b45309;
+    --warn-soft:#fff5e6;
+    --danger:#dc2626;
+    --danger-soft:#fdecec;
+    --shadow:0 1px 2px rgba(15,23,42,.06), 0 12px 28px -12px rgba(15,23,42,.18);
+    --radius:18px;
+    --field:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#080e1a;
+      --bg-grad-1:#0e1a30;
+      --bg-grad-2:#080e1a;
+      --card:#111b2e;
+      --card-soft:#0d1626;
+      --text:#e8eefb;
+      --text-soft:#c8d4e8;
+      --muted:#94a7c4;
+      --border:#233149;
+      --border-strong:#33455f;
+      --primary:#60a5fa;
+      --primary-dark:#3b82f6;
+      --primary-soft:#152540;
+      --up:#f87171;
+      --down:#60a5fa;
+      --ok:#34d399;
+      --ok-soft:#0f2b22;
+      --warn:#fbbf24;
+      --warn-soft:#2a2110;
+      --danger:#f87171;
+      --danger-soft:#2a1414;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 18px 40px -18px rgba(0,0,0,.7);
+      --field:#0c1524;
+    }
+  }
+  html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+  body{
+    margin:0;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",system-ui,"Segoe UI",Roboto,sans-serif;
+    background:
+      radial-gradient(1200px 520px at 50% -260px, var(--bg-grad-1) 0%, transparent 70%),
+      linear-gradient(180deg, var(--bg-grad-2), var(--bg) 320px);
+    color:var(--text);
+    line-height:1.6;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{ color:var(--primary); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .wrap{ width:100%; max-width:1080px; margin:0 auto; padding:0 16px; }
+
+  /* ── 헤더 ── */
+  .site-header{
+    position:sticky; top:0; z-index:30;
+    background:var(--bg);
+    background:color-mix(in srgb, var(--bg) 82%, transparent);
+    backdrop-filter:saturate(160%) blur(12px);
+    -webkit-backdrop-filter:saturate(160%) blur(12px);
+    border-bottom:1px solid var(--border);
+  }
+  .header-inner{ display:flex; align-items:center; justify-content:space-between; gap:12px; height:58px; }
+  .brand{ display:flex; align-items:center; gap:8px; font-weight:800; color:var(--text); font-size:1.02rem; letter-spacing:-.02em; }
+  .brand:hover{ text-decoration:none; }
+  .brand .mark{
+    width:28px; height:28px; border-radius:9px; display:grid; place-items:center;
+    background:linear-gradient(140deg,var(--primary),var(--primary-dark)); color:#fff; font-size:15px;
+  }
+  .header-note{ font-size:.8rem; color:var(--muted); white-space:nowrap; }
+  @media (max-width:520px){ .header-note{ display:none; } }
+
+  /* ── 히어로 ── */
+  .hero{ padding:34px 0 10px; text-align:center; }
+  .hero h1{
+    margin:0 0 10px; font-size:clamp(1.45rem, 4.6vw, 2.15rem); line-height:1.32;
+    letter-spacing:-.035em; font-weight:800;
+  }
+  .hero h1 .accent{
+    background:linear-gradient(95deg,var(--primary),#7c3aed);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero p{ margin:0 auto; max-width:660px; color:var(--muted); font-size:.95rem; }
+  .badges{ display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin-top:14px; list-style:none; padding:0; }
+  .badges li{
+    font-size:.76rem; font-weight:600; color:var(--text-soft);
+    background:var(--card); border:1px solid var(--border); border-radius:999px; padding:4px 10px;
+  }
+
+  /* ── 광고 자리 ── */
+  .ad-slot{
+    margin:20px 0; min-height:96px; display:flex; flex-direction:column; gap:2px;
+    align-items:center; justify-content:center; text-align:center;
+    border:1px dashed var(--border-strong); border-radius:14px;
+    background:var(--card-soft); color:var(--muted);
+  }
+  .ad-slot span{ font-size:.82rem; font-weight:700; opacity:.75; }
+  .ad-slot small{ font-size:.7rem; opacity:.6; }
+  .ad-slot--inline{ min-height:250px; }
+  @media (max-width:640px){ .ad-slot--inline{ min-height:200px; } }
+
+  /* ── 탭 ── */
+  .tabs{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:6px;
+    background:var(--card); border:1px solid var(--border); border-radius:16px;
+    padding:6px; box-shadow:var(--shadow); margin:22px 0 18px;
+  }
+  .tabs--2{ grid-template-columns:repeat(2,1fr); }
+  .tabs button{
+    appearance:none; border:0; cursor:pointer; font:inherit; font-weight:700; font-size:.9rem;
+    color:var(--muted); background:transparent; border-radius:11px; padding:12px 6px;
+    transition:background .18s ease, color .18s ease, transform .12s ease;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; line-height:1.4;
+    letter-spacing:-.02em;
+  }
+  .tabs button small{ font-size:.7rem; font-weight:500; opacity:.75; line-height:1.3; display:block; }
+  .tabs button:hover{ color:var(--text); background:var(--card-soft); }
+  .tabs button[aria-selected="true"]{
+    color:#fff; background:linear-gradient(140deg,var(--primary),var(--primary-dark));
+    box-shadow:0 8px 20px -10px var(--primary);
+  }
+  .tabs button[aria-selected="true"] small{ opacity:.9; }
+
+  /* ── 카드 & 레이아웃 ── */
+  .panel{ display:none; }
+  .panel.is-active{ display:block; animation:fade .22s ease both; }
+  @keyframes fade{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } }
+  .calc{ display:grid; grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr); gap:16px; align-items:start; }
+  @media (max-width:880px){ .calc{ grid-template-columns:1fr; } }
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:var(--radius);
+    padding:20px; box-shadow:var(--shadow);
+  }
+  .card--result{ position:sticky; top:72px; }
+  @media (max-width:880px){ .card--result{ position:static; } }
+  .card h2{ margin:0 0 4px; font-size:1.02rem; letter-spacing:-.03em; font-weight:800; }
+  .card h2 .num{
+    display:inline-grid; place-items:center; width:22px; height:22px; border-radius:7px;
+    background:var(--primary-soft); color:var(--primary); font-size:.76rem; margin-right:7px;
+    vertical-align:2px;
+  }
+  .card .sub{ margin:0 0 16px; font-size:.82rem; color:var(--muted); }
+
+  /* ── 입력 필드 ── */
+  .fields{ display:grid; gap:12px; }
+  .fields--2{ grid-template-columns:1fr 1fr; }
+  .fields--3{ grid-template-columns:repeat(3,1fr); }
+  @media (max-width:520px){ .fields--2,.fields--3{ grid-template-columns:1fr; } }
+  .field{ display:block; }
+  .field > .field-label{
+    display:flex; align-items:center; gap:5px; margin-bottom:6px;
+    font-size:.82rem; font-weight:700; color:var(--text-soft);
+  }
+  .field .hint{ font-size:.72rem; font-weight:500; color:var(--muted); }
+  .input-wrap{ position:relative; display:flex; align-items:center; }
+  .input-wrap input{
+    width:100%; font:inherit; font-weight:700; font-size:1rem; color:var(--text);
+    background:var(--field); border:1.5px solid var(--border); border-radius:12px;
+    padding:12px 40px 12px 13px; transition:border-color .15s ease, box-shadow .15s ease;
+    font-variant-numeric:tabular-nums;
+  }
+  .input-wrap input::-webkit-outer-spin-button,
+  .input-wrap input::-webkit-inner-spin-button{ -webkit-appearance:none; margin:0; }
+  .input-wrap input:hover{ border-color:var(--border-strong); }
+  .input-wrap input:focus{
+    outline:none; border-color:var(--primary);
+    box-shadow:0 0 0 4px rgba(37,99,235,.16);
+    box-shadow:0 0 0 4px color-mix(in srgb, var(--primary) 16%, transparent);
+  }
+  .input-wrap .unit{
+    position:absolute; right:13px; font-size:.82rem; font-weight:700; color:var(--muted);
+    pointer-events:none;
+  }
+  .input-wrap input:disabled{ background:var(--card-soft); color:var(--muted); }
+  .input-wrap input[type="date"]{ padding-right:12px; font-size:.92rem; }
+  input[type="text"].plain, textarea{
+    width:100%; font:inherit; font-size:.95rem; color:var(--text);
+    background:var(--field); border:1.5px solid var(--border); border-radius:12px; padding:11px 13px;
+  }
+  textarea{ resize:vertical; min-height:76px; line-height:1.6; }
+  input[type="text"].plain:focus, textarea:focus{ outline:none; border-color:var(--primary); box-shadow:0 0 0 4px color-mix(in srgb, var(--primary) 16%, transparent); }
+  select{
+    width:100%; font:inherit; font-weight:700; font-size:.95rem; color:var(--text);
+    background:var(--field); border:1.5px solid var(--border); border-radius:12px; padding:12px 13px;
+    appearance:none; cursor:pointer;
+    background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+    background-position:calc(100% - 18px) 52%, calc(100% - 13px) 52%;
+    background-size:5px 5px,5px 5px; background-repeat:no-repeat;
+  }
+  select:focus{ outline:none; border-color:var(--primary); box-shadow:0 0 0 4px color-mix(in srgb, var(--primary) 16%, transparent); }
+
+  /* ── 세그먼트 ── */
+  .segment{ display:inline-flex; background:var(--card-soft); border:1px solid var(--border); border-radius:11px; padding:3px; gap:3px; flex-wrap:wrap; }
+  .segment button{
+    appearance:none; border:0; cursor:pointer; font:inherit; font-size:.8rem; font-weight:700;
+    color:var(--muted); background:transparent; padding:7px 12px; border-radius:8px; white-space:nowrap;
+  }
+  .segment button[aria-pressed="true"]{ background:var(--card); color:var(--primary); box-shadow:0 1px 3px rgba(15,23,42,.14); }
+  @media (prefers-color-scheme: dark){ .segment button[aria-pressed="true"]{ background:var(--primary-soft); } }
+  .seg-row{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; justify-content:space-between; margin-bottom:14px; }
+  .seg-row .seg-label{ font-size:.8rem; font-weight:700; color:var(--muted); }
+
+  /* ── 체크박스 ── */
+  .check{
+    display:flex; align-items:flex-start; gap:9px; padding:10px 12px; border:1.5px solid var(--border);
+    border-radius:12px; background:var(--field); cursor:pointer; font-size:.85rem; font-weight:600; color:var(--text-soft);
+  }
+  .check input{ appearance:none; width:18px; height:18px; flex:0 0 18px; margin:2px 0 0; border:1.5px solid var(--border-strong);
+    border-radius:6px; background:var(--card); cursor:pointer; display:grid; place-items:center; transition:all .15s ease; }
+  .check input:checked{ background:var(--primary); border-color:var(--primary); }
+  .check input:checked::after{ content:""; width:9px; height:5px; border-left:2px solid #fff; border-bottom:2px solid #fff; transform:rotate(-45deg) translateY(-1px); }
+  .check:has(input:checked){ border-color:color-mix(in srgb,var(--primary) 45%, var(--border)); background:var(--primary-soft); }
+  .check small{ display:block; font-size:.74rem; font-weight:500; color:var(--muted); margin-top:2px; }
+
+  .btn{
+    appearance:none; cursor:pointer; font:inherit; font-weight:700; font-size:.86rem;
+    border-radius:11px; padding:11px 15px; border:1.5px solid var(--border);
+    background:var(--card); color:var(--text-soft); transition:all .15s ease;
+    display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  }
+  .btn:hover{ border-color:var(--border-strong); background:var(--card-soft); color:var(--text); }
+  .btn--dashed{ border-style:dashed; width:100%; margin-top:10px; color:var(--primary); border-color:color-mix(in srgb,var(--primary) 38%, var(--border)); }
+  .btn--primary{ background:linear-gradient(140deg,var(--primary),var(--primary-dark)); border-color:transparent; color:#fff; }
+  .btn--primary:hover{ filter:brightness(1.06); color:#fff; }
+  .btn--sm{ padding:8px 12px; font-size:.8rem; }
+  .btn-row{ display:flex; gap:8px; margin-top:14px; flex-wrap:wrap; }
+  .btn-row .btn{ flex:1; min-width:120px; }
+
+  /* ── 결과 ── */
+  .big{
+    background:linear-gradient(150deg, var(--primary-soft), var(--card) 62%);
+    background:linear-gradient(150deg, color-mix(in srgb,var(--primary) 12%, var(--card)), var(--card) 62%);
+    border:1px solid var(--border);
+    border:1px solid color-mix(in srgb,var(--primary) 22%, var(--border));
+    border-radius:15px; padding:16px 16px 14px; margin-bottom:14px;
+  }
+  .big .big-label{ display:block; font-size:.8rem; font-weight:700; color:var(--muted); margin-bottom:2px; }
+  .big strong{ display:block; font-size:clamp(1.6rem,6vw,2.1rem); font-weight:800; letter-spacing:-.04em; line-height:1.2; font-variant-numeric:tabular-nums; }
+  .big .chip{
+    display:inline-block; margin-top:8px; font-size:.78rem; font-weight:800; border-radius:999px; padding:3px 10px;
+    background:var(--card); border:1px solid var(--border); color:var(--muted); font-variant-numeric:tabular-nums;
+  }
+  .rows{ display:grid; }
+  .row{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    padding:9px 0; border-bottom:1px dashed var(--border); font-size:.88rem;
+  }
+  .row:last-child{ border-bottom:0; }
+  .row dt, .row .k{ color:var(--muted); font-weight:600; }
+  .row dd, .row .v{ margin:0; font-weight:800; font-variant-numeric:tabular-nums; text-align:right; letter-spacing:-.01em; }
+  .row--hl{ background:var(--primary-soft); margin:6px -10px; padding:11px 10px; border-radius:10px; border-bottom:0; }
+  .row--hl .k{ color:var(--primary); font-weight:800; }
+  .up{ color:var(--up) !important; }
+  .down{ color:var(--down) !important; }
+  .zero{ color:var(--muted) !important; }
+  .ok{ color:var(--ok) !important; }
+  .warn{ color:var(--warn) !important; }
+  .danger{ color:var(--danger) !important; }
+  .note{
+    margin-top:12px; font-size:.76rem; color:var(--muted);
+    background:var(--card-soft); border:1px solid var(--border); border-radius:11px; padding:10px 12px;
+  }
+  .note strong{ color:var(--text-soft); }
+  .note.warn{ border-color:color-mix(in srgb,var(--warn) 34%, var(--border)); background:var(--warn-soft); color:var(--text-soft); }
+  .note.danger{ border-color:color-mix(in srgb,var(--danger) 34%, var(--border)); background:var(--danger-soft); color:var(--text-soft); }
+  .note.ok{ border-color:color-mix(in srgb,var(--ok) 34%, var(--border)); background:var(--ok-soft); color:var(--text-soft); }
+
+  /* ── 상태 배지 ── */
+  .status{
+    display:flex; align-items:center; gap:10px; border-radius:14px; padding:13px 15px; margin-bottom:14px;
+    border:1px solid var(--border); background:var(--card-soft); font-weight:800; letter-spacing:-.02em;
+  }
+  .status .dot{ width:11px; height:11px; border-radius:50%; background:var(--muted); flex:0 0 11px; }
+  .status small{ display:block; font-size:.76rem; font-weight:600; color:var(--muted); letter-spacing:0; }
+  .status--ok{ background:var(--ok-soft); border-color:color-mix(in srgb,var(--ok) 30%, var(--border)); color:var(--ok); }
+  .status--ok .dot{ background:var(--ok); }
+  .status--warn{ background:var(--warn-soft); border-color:color-mix(in srgb,var(--warn) 30%, var(--border)); color:var(--warn); }
+  .status--warn .dot{ background:var(--warn); }
+  .status--danger{ background:var(--danger-soft); border-color:color-mix(in srgb,var(--danger) 32%, var(--border)); color:var(--danger); }
+  .status--danger .dot{ background:var(--danger); }
+
+  /* ── 결과 표 ── */
+  .table-wrap{ margin-top:14px; overflow-x:auto; border:1px solid var(--border); border-radius:12px; }
+  table{ width:100%; border-collapse:collapse; font-size:.8rem; font-variant-numeric:tabular-nums; }
+  caption{ caption-side:top; text-align:left; font-size:.76rem; font-weight:700; color:var(--muted); padding:8px 10px; background:var(--card-soft); border-bottom:1px solid var(--border); }
+  th, td{ padding:8px 10px; text-align:right; white-space:nowrap; border-bottom:1px solid var(--border); }
+  th{ font-size:.72rem; color:var(--muted); font-weight:700; background:var(--card-soft); }
+  th:first-child, td:first-child{ text-align:left; }
+  tr:last-child td{ border-bottom:0; }
+  tr.is-total td{ font-weight:800; background:color-mix(in srgb,var(--primary) 6%, transparent); }
+  tr.is-mark td{ background:var(--warn-soft); font-weight:800; }
+  td.wrap-cell{ white-space:normal; min-width:150px; }
+
+  /* ── 차트 ── */
+  .chart{ margin-top:14px; }
+  .chart svg{ width:100%; height:auto; display:block; overflow:visible; }
+  .chart figcaption{ font-size:.74rem; color:var(--muted); margin-top:6px; }
+  .legend{ display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; font-size:.74rem; color:var(--muted); }
+  .legend i{ display:inline-block; width:9px; height:9px; border-radius:3px; margin-right:4px; }
+
+  /* ── 점수 게이지 ── */
+  .score{
+    display:flex; align-items:center; gap:14px; border:1px solid var(--border); border-radius:15px;
+    padding:14px 16px; background:var(--card-soft); margin-bottom:14px;
+  }
+  .score .num{ font-size:2rem; font-weight:800; letter-spacing:-.04em; line-height:1; font-variant-numeric:tabular-nums; }
+  .score .num small{ font-size:.8rem; font-weight:700; color:var(--muted); letter-spacing:0; }
+  .score .meta{ flex:1; min-width:0; }
+  .score .meta b{ display:block; font-size:.86rem; }
+  .score .meta span{ font-size:.76rem; color:var(--muted); }
+  .meter{ height:8px; border-radius:999px; background:var(--border); overflow:hidden; margin-top:7px; }
+  .meter > i{ display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,var(--ok),var(--warn),var(--danger)); width:0; transition:width .25s ease; }
+
+  /* ── 리스크 항목 ── */
+  .items{ display:grid; gap:8px; margin-top:12px; }
+  .item{
+    border:1px solid var(--border); border-radius:12px; padding:11px 13px; background:var(--card-soft);
+    display:grid; gap:3px;
+  }
+  .item .head{ display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .item .head b{ font-size:.85rem; letter-spacing:-.01em; }
+  .item .desc{ font-size:.76rem; color:var(--muted); }
+  .item .num{ font-size:.78rem; font-weight:800; font-variant-numeric:tabular-nums; }
+  .tag{
+    font-size:.7rem; font-weight:800; border-radius:999px; padding:2px 9px; white-space:nowrap;
+    background:var(--card); border:1px solid var(--border); color:var(--muted);
+  }
+  .tag--danger{ background:var(--danger-soft); color:var(--danger); border-color:color-mix(in srgb,var(--danger) 32%, var(--border)); }
+  .tag--warn{ background:var(--warn-soft); color:var(--warn); border-color:color-mix(in srgb,var(--warn) 32%, var(--border)); }
+  .tag--ok{ background:var(--ok-soft); color:var(--ok); border-color:color-mix(in srgb,var(--ok) 30%, var(--border)); }
+
+  /* ── 프리셋 ── */
+  .presets{ display:flex; flex-wrap:wrap; gap:7px; margin:0 0 16px; }
+  .presets button{
+    appearance:none; cursor:pointer; font:inherit; font-size:.78rem; font-weight:700;
+    border:1.5px solid var(--border); background:var(--card); color:var(--text-soft);
+    border-radius:999px; padding:7px 12px;
+  }
+  .presets button:hover{ border-color:var(--primary); color:var(--primary); }
+
+  /* ── 모달 ── */
+  .modal{
+    position:fixed; inset:0; z-index:80; display:none; place-items:center; padding:16px;
+    background:rgba(8,14,26,.55); backdrop-filter:blur(3px);
+  }
+  .modal.is-open{ display:grid; }
+  .modal .sheet{
+    background:var(--card); border:1px solid var(--border); border-radius:18px; box-shadow:var(--shadow);
+    width:100%; max-width:720px; max-height:86vh; display:flex; flex-direction:column; overflow:hidden;
+  }
+  .modal .sheet header{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:14px 16px; border-bottom:1px solid var(--border); }
+  .modal .sheet header strong{ font-size:.95rem; }
+  .modal .sheet .body{ padding:16px; overflow:auto; }
+  .modal .sheet footer{ padding:12px 16px; border-top:1px solid var(--border); display:flex; gap:8px; justify-content:flex-end; flex-wrap:wrap; }
+  .draft{
+    white-space:pre-wrap; word-break:break-word; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.8rem; line-height:1.75; background:var(--card-soft); border:1px solid var(--border);
+    border-radius:12px; padding:16px; margin:0; color:var(--text-soft);
+  }
+
+  /* ── 안내/FAQ ── */
+  .prose{ margin-top:16px; }
+  .prose h2{ font-size:1.05rem; margin:0 0 10px; letter-spacing:-.03em; }
+  .prose h3{ font-size:.92rem; margin:18px 0 6px; }
+  .prose p, .prose li{ font-size:.87rem; color:var(--text-soft); }
+  .prose ol, .prose ul{ padding-left:20px; margin:8px 0; }
+  .prose li{ margin:4px 0; }
+  .formula{
+    display:block; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.8rem; background:var(--card-soft); border:1px solid var(--border);
+    border-radius:10px; padding:11px 13px; margin:8px 0; color:var(--text-soft);
+    overflow-x:auto; white-space:nowrap;
+  }
+  details{
+    border:1px solid var(--border); border-radius:12px; padding:0; margin:8px 0;
+    background:var(--card-soft); overflow:hidden;
+  }
+  details summary{
+    cursor:pointer; padding:12px 14px; font-size:.87rem; font-weight:700; color:var(--text);
+    list-style:none; display:flex; justify-content:space-between; align-items:center; gap:10px;
+  }
+  details summary::-webkit-details-marker{ display:none; }
+  details summary::after{ content:"+"; font-weight:800; color:var(--primary); font-size:1rem; }
+  details[open] summary::after{ content:"−"; }
+  details .body{ padding:0 14px 13px; font-size:.84rem; color:var(--text-soft); }
+  details .body p{ margin:0 0 8px; }
+
+  /* ── 푸터 ── */
+  .site-footer{
+    margin-top:28px; padding:22px 0 34px; border-top:1px solid var(--border);
+    color:var(--muted); font-size:.78rem;
+  }
+  .site-footer .disclaimer{
+    background:var(--card); border:1px solid var(--border); border-radius:13px;
+    padding:13px 15px; margin-bottom:12px; line-height:1.65;
+  }
+  .site-footer .disclaimer strong{ color:var(--text-soft); }
+  .site-footer .meta{ display:flex; flex-wrap:wrap; gap:6px 14px; justify-content:space-between; }
+  .site-footer .links{ line-height:2; }
+  [hidden]{ display:none !important; }
+  .skip{ position:absolute; left:-9999px; }
+  .skip:focus{ left:8px; top:8px; background:var(--card); padding:8px 12px; border-radius:8px; z-index:99; }
+  :focus-visible{ outline:2px solid var(--primary); outline-offset:2px; }
+  @media print{
+    .tabs,.ad-slot,.site-header,.presets{ display:none !important; }
+    .panel{ display:block !important; }
+    body{ background:#fff; }
+    .card{ box-shadow:none; border-color:#ccc; }
+    body.printing > :not(.modal){ display:none !important; }
+    body.printing .modal{ position:static; display:block; background:#fff; padding:0; }
+    body.printing .modal .sheet{ max-height:none; max-width:100%; border:0; box-shadow:none; border-radius:0; }
+    body.printing .modal .sheet header,
+    body.printing .modal .sheet footer{ display:none !important; }
+    body.printing .modal .sheet .body{ overflow:visible; padding:0; }
+    body.printing .draft{ border:0; background:#fff; font-size:11pt; line-height:1.9; white-space:pre-wrap; }
+  }
+</style>
+</head>
+<body>
+<style>
+  .seg-note{ font-size:.74rem; color:var(--muted); margin:-4px 0 12px; }
+  .limit-cards{ display:grid; gap:8px; margin:10px 0 4px; }
+  .limit-cards .item .head b{ font-size:.85rem; }
+  .check-list{ display:grid; gap:7px; margin-top:10px; }
+  .check-list .ck{ display:flex; gap:8px; font-size:.83rem; color:var(--text-soft); align-items:flex-start; }
+  .check-list .ck i{ flex:none; width:18px; height:18px; border-radius:6px; display:grid; place-items:center;
+    background:var(--ok-soft); color:var(--ok); font-style:normal; font-size:.7rem; font-weight:900; margin-top:2px; }
+  .mini-kv{ display:flex; justify-content:space-between; gap:8px; font-size:.8rem; }
+  .mini-kv b{ font-variant-numeric:tabular-nums; }
+</style>
+
+<a class="skip" href="#calc">계산기로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">🎁</span>증여세·차용증 계산기</a>
+    <span class="header-note">2026년 기준 · 회원가입 없음 · 서버 전송 없음</span>
+  </div>
+</header>
+
+<main class="wrap" id="calc">
+  <section class="hero">
+    <h1>가족에게 <span class="accent">세금 없이</span> 줄 수 있는 한도</h1>
+    <p>배우자 6억, 직계존속·직계비속 5천만 원(미성년 2천만 원), 기타친족 1천만 원의 10년 합산 공제와 누진세율(10~50%), 신고세액공제 3%를 반영해 <strong>증여세와 실효세율</strong>을 계산합니다. 가족 간 계좌이체가 차용으로 인정되는 <strong>적정이자율 4.6%</strong>와 무이자 안전 한도까지 함께 확인하세요.</p>
+    <ul class="badges">
+      <li>✅ 10년 합산 공제 · 세대생략 할증</li>
+      <li>✅ 신고세액공제 3% 반영</li>
+      <li>✅ 적정이자율 4.6% · 무이자 한도 2억 1,700만</li>
+      <li>✅ 입력값은 브라우저에서만 계산</li>
+    </ul>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="계산 종류">
+    <button type="button" role="tab" id="tab-gift" aria-controls="panel-gift" aria-selected="true">🎁 증여세 계산<small>공제·누진세율</small></button>
+    <button type="button" role="tab" id="tab-limit" aria-controls="panel-limit" aria-selected="false">📋 남은 면제 한도<small>10년 합산</small></button>
+    <button type="button" role="tab" id="tab-loan" aria-controls="panel-loan" aria-selected="false">📝 차용증·계좌이체<small>4.6% 적정이자율</small></button>
+  </div>
+
+  <!-- ================= 패널 1: 증여세 ================= -->
+  <section class="panel is-active" id="panel-gift" role="tabpanel" aria-labelledby="tab-gift">
+    <div class="calc">
+      <div class="card">
+        <h2><span class="num">1</span>누가 누구에게 얼마</h2>
+        <p class="sub">공제 한도는 증여하는 사람이 아니라 <strong>받는 사람(수증자) 기준</strong>으로 10년간 합산합니다.</p>
+
+        <div class="presets" id="presets-gift" role="group" aria-label="예시 불러오기">
+          <button type="button" data-preset="car">부모 → 성인 자녀 5,000만</button>
+          <button type="button" data-preset="house">부모 → 자녀 전세보증금 2억</button>
+          <button type="button" data-preset="spouse">배우자에게 7억</button>
+        </div>
+
+        <div class="fields fields--2">
+          <label class="field">
+            <span class="field-label">증여자와의 관계</span>
+            <select id="sel-relation">
+              <option value="ancestor" selected>직계존속 (부모·조부모)</option>
+              <option value="descendant">직계비속 (자녀·손자녀)</option>
+              <option value="spouse">배우자</option>
+              <option value="other">기타친족 (4촌 혈족·3촌 인척)</option>
+              <option value="none">그 외 (지인 등)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">수증자 나이</span>
+            <select id="sel-minor">
+              <option value="adult" selected>성년 (만 19세 이상)</option>
+              <option value="minor">미성년</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">증여재산가액 <span class="hint">시가 기준</span></span>
+            <span class="input-wrap"><input id="in-amount" data-num inputmode="numeric" value="50,000,000" autocomplete="off"><span class="unit">원</span></span>
+          </label>
+          <label class="field">
+            <span class="field-label">인수한 채무 <span class="hint">담보대출·임대보증금</span></span>
+            <span class="input-wrap"><input id="in-debt" data-num inputmode="numeric" value="0" autocomplete="off"><span class="unit">원</span></span>
+          </label>
+        </div>
+
+        <div class="fields fields--2" style="margin-top:12px;">
+          <label class="field">
+            <span class="field-label">10년 내 이미 받은 공제액 <span class="hint">같은 그룹 합산</span></span>
+            <span class="input-wrap"><input id="in-used" data-num inputmode="numeric" value="0" autocomplete="off"><span class="unit">원</span></span>
+          </label>
+          <label class="field">
+            <span class="field-label">이미 쓴 혼인·출산 공제 <span class="hint">통산 1억</span></span>
+            <span class="input-wrap"><input id="in-used-marry" data-num inputmode="numeric" value="0" autocomplete="off"><span class="unit">원</span></span>
+          </label>
+        </div>
+
+        <label class="check" style="margin-top:12px;">
+          <input type="checkbox" id="chk-marry">
+          <span>혼인신고일 전후 2년 이내(또는 자녀 출생·입양 후 2년 이내) 증여
+            <small>증여재산공제와 별도로 1억 원을 더 공제합니다.</small>
+          </span>
+        </label>
+        <label class="check" style="margin-top:8px;">
+          <input type="checkbox" id="chk-skip">
+          <span>세대를 건너뛴 증여 (조부모 → 손자녀)
+            <small>산출세액의 30%(미성년 수증자는 40%)가 할증됩니다.</small>
+          </span>
+        </label>
+      </div>
+
+      <div class="card card--result">
+        <h2><span class="num">2</span>증여세와 신고기한</h2>
+        <p class="sub">상속세 및 증여세법 제53조·제55조·제56조·제69조</p>
+
+        <div class="big">
+          <span class="big-label">낼 증여세</span>
+          <strong id="out-tax">—</strong>
+          <span class="chip" id="out-effrate">—</span>
+        </div>
+
+        <div class="status" id="st-gift">
+          <span class="dot"></span>
+          <span><span id="st-gift-text">—</span><small id="st-gift-sub">—</small></span>
+        </div>
+
+        <div class="rows">
+          <div class="row"><span class="k">증여세 과세가액</span><span class="v" id="out-base-amount">—</span></div>
+          <div class="row"><span class="k">증여재산공제 한도</span><span class="v" id="out-deduct-limit">—</span></div>
+          <div class="row"><span class="k">이번에 적용되는 공제</span><span class="v" id="out-deduct">—</span></div>
+          <div class="row"><span class="k">혼인·출산 공제</span><span class="v" id="out-marry">—</span></div>
+          <div class="row row--hl"><span class="k">과세표준</span><span class="v" id="out-taxbase">—</span></div>
+          <div class="row"><span class="k">적용 세율</span><span class="v" id="out-rate">—</span></div>
+          <div class="row"><span class="k">산출세액</span><span class="v" id="out-calc">—</span></div>
+          <div class="row"><span class="k">세대생략 할증</span><span class="v" id="out-skip">—</span></div>
+          <div class="row"><span class="k">신고세액공제 (3%)</span><span class="v" id="out-credit">—</span></div>
+          <div class="row row--hl"><span class="k">납부할 세액</span><span class="v" id="out-final">—</span></div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>과세표준 구간별 세율</caption>
+            <thead><tr><th scope="col">과세표준</th><th scope="col">세율</th><th scope="col">누진공제</th></tr></thead>
+            <tbody id="out-rate-table"></tbody>
+          </table>
+        </div>
+        <p class="note" id="out-gift-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 패널 2: 남은 한도 ================= -->
+  <section class="panel" id="panel-limit" role="tabpanel" aria-labelledby="tab-limit">
+    <div class="calc">
+      <div class="card">
+        <h2><span class="num">1</span>지금까지 받은 만큼 빼고 남은 한도</h2>
+        <p class="sub">증여재산공제는 증여자별이 아니라 <strong>그룹별</strong>로 10년간 합산됩니다. 부모가 각각 줘도 직계존속 그룹에서 5천만 원 한 번입니다.</p>
+
+        <div class="fields fields--2">
+          <label class="field">
+            <span class="field-label">관계</span>
+            <select id="sel-l-relation">
+              <option value="ancestor" selected>직계존속 (부모·조부모)</option>
+              <option value="descendant">직계비속 (자녀·손자녀)</option>
+              <option value="spouse">배우자</option>
+              <option value="other">기타친족</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">수증자 나이</span>
+            <select id="sel-l-minor">
+              <option value="adult" selected>성년</option>
+              <option value="minor">미성년</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">10년 내 받은 증여 합계 <span class="hint">공제 사용액 기준</span></span>
+            <span class="input-wrap"><input id="in-l-used" data-num inputmode="numeric" value="0" autocomplete="off"><span class="unit">원</span></span>
+          </label>
+          <label class="field">
+            <span class="field-label">혼인·출산 공제 사용액</span>
+            <span class="input-wrap"><input id="in-l-marry" data-num inputmode="numeric" value="0" autocomplete="off"><span class="unit">원</span></span>
+          </label>
+        </div>
+        <p class="seg-note">10년이 지난 증여는 합산에서 빠집니다. 기준일은 이번 증여일에서 10년을 거슬러 올라간 날입니다.</p>
+
+        <div class="table-wrap" style="margin-top:14px;">
+          <table>
+            <caption>관계별 증여재산공제 (10년 합산)</caption>
+            <thead><tr><th scope="col">증여자</th><th scope="col">공제 한도</th></tr></thead>
+            <tbody id="out-l-table"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card card--result">
+        <h2><span class="num">2</span>세금 없이 줄 수 있는 금액</h2>
+        <p class="sub">남은 공제 + 혼인·출산 공제</p>
+
+        <div class="big">
+          <span class="big-label">앞으로 세금 없이 증여 가능한 금액</span>
+          <strong id="out-l-room">—</strong>
+          <span class="chip" id="out-l-chip">—</span>
+        </div>
+
+        <div class="status" id="st-limit">
+          <span class="dot"></span>
+          <span><span id="st-limit-text">—</span><small id="st-limit-sub">—</small></span>
+        </div>
+
+        <div class="limit-cards" id="out-l-cards"></div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>한도 초과분에 붙는 세금 (공제 여력이 남아 있지 않다고 가정)</caption>
+            <thead><tr><th scope="col">증여액</th><th scope="col">과세표준</th><th scope="col">증여세</th><th scope="col">실효세율</th></tr></thead>
+            <tbody id="out-l-tax"></tbody>
+          </table>
+        </div>
+
+        <p class="note" id="out-l-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 패널 3: 차용증 ================= -->
+  <section class="panel" id="panel-loan" role="tabpanel" aria-labelledby="tab-loan">
+    <div class="calc">
+      <div class="card">
+        <h2><span class="num">1</span>빌려준 돈인지, 준 돈인지</h2>
+        <p class="sub">가족 간 금전 거래는 원칙적으로 증여로 추정됩니다. 차용으로 인정받으려면 상환능력·차용증·상환내역이 함께 있어야 합니다.</p>
+
+        <div class="presets" id="presets-loan" role="group" aria-label="예시 불러오기">
+          <button type="button" data-preset="two">2억 무이자</button>
+          <button type="button" data-preset="three">3억 무이자</button>
+          <button type="button" data-preset="low">5억 · 연 2%</button>
+        </div>
+
+        <div class="fields fields--2">
+          <label class="field">
+            <span class="field-label">차용금액</span>
+            <span class="input-wrap"><input id="in-l-amount" data-num inputmode="numeric" value="200,000,000" autocomplete="off"><span class="unit">원</span></span>
+          </label>
+          <label class="field">
+            <span class="field-label">약정 이자율 <span class="hint">무이자면 0</span></span>
+            <span class="input-wrap"><input id="in-l-rate" type="number" step="0.1" min="0" max="20" value="0" autocomplete="off"><span class="unit">%</span></span>
+          </label>
+          <label class="field">
+            <span class="field-label">차용 기간</span>
+            <span class="input-wrap"><input id="in-l-years" type="number" step="1" min="1" max="20" value="1" autocomplete="off"><span class="unit">년</span></span>
+          </label>
+          <label class="field">
+            <span class="field-label">적정이자율 <span class="hint">2026년 기준 4.6%</span></span>
+            <span class="input-wrap"><input id="in-l-fair" type="number" step="0.1" min="0" max="20" value="4.6" autocomplete="off"><span class="unit">%</span></span>
+          </label>
+        </div>
+        <p class="seg-note">적정이자율은 국세청 고시 이자율(당좌대출이자율)로 매년 바뀝니다. 2026년 기준 4.6%입니다.</p>
+      </div>
+
+      <div class="card card--result">
+        <h2><span class="num">2</span>이자 차액과 증여세</h2>
+        <p class="sub">상속세 및 증여세법 제41조의4</p>
+
+        <div class="big">
+          <span class="big-label">증여재산가액 (이자 차액)</span>
+          <strong id="out-loan-gift">—</strong>
+          <span class="chip" id="out-loan-chip">—</span>
+        </div>
+
+        <div class="status" id="st-loan">
+          <span class="dot"></span>
+          <span><span id="st-loan-text">—</span><small id="st-loan-sub">—</small></span>
+        </div>
+
+        <div class="rows">
+          <div class="row"><span class="k">적정이자율로 계산한 이자 (연)</span><span class="v" id="out-fair-int">—</span></div>
+          <div class="row"><span class="k">실제 지급한 이자 (연)</span><span class="v" id="out-real-int">—</span></div>
+          <div class="row row--hl"><span class="k">이자 차액 (연)</span><span class="v" id="out-diff">—</span></div>
+          <div class="row"><span class="k">차용 기간 합계 차액</span><span class="v" id="out-diff-total">—</span></div>
+          <div class="row"><span class="k">무이자 안전 한도 (연 이자 1,000만 원 기준)</span><span class="v" id="out-safe">—</span></div>
+          <div class="row"><span class="k">안전 한도까지 남은 여유</span><span class="v" id="out-room">—</span></div>
+          <div class="row"><span class="k">예상 증여세 (공제 여력 0 가정)</span><span class="v" id="out-loan-tax">—</span></div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>차용금액별 무이자 이자 차액 (적정이자율 4.6%)</caption>
+            <thead><tr><th scope="col">차용금액</th><th scope="col">연 이자 차액</th><th scope="col">과세</th></tr></thead>
+            <tbody id="out-loan-table"></tbody>
+          </table>
+        </div>
+
+        <div class="check-list">
+          <div class="ck"><i>1</i><span>금전 거래 시점에 차용증을 쓰고 확정일자·공증으로 작성 시기를 증명하세요. 사후에 만든 차용증은 인정받기 어렵습니다.</span></div>
+          <div class="ck"><i>2</i><span>약정한 이자를 실제로 정기 이체하고, 원금 상환 기록을 남기세요. 국세청은 상환 시점까지 사후관리합니다.</span></div>
+          <div class="ck"><i>3</i><span>소득에 비해 과도한 금액, 비현실적으로 긴 만기, 일시 상환 조건은 차용이 아닌 증여로 판단되기 쉽습니다.</span></div>
+        </div>
+
+        <p class="note" id="out-loan-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 해설 ================= -->
+  <section class="card prose" style="margin-top:18px;">
+    <h2>계산 근거 · 제도 해설</h2>
+
+    <h3>1. 증여재산공제는 10년 합산</h3>
+    <p>배우자·직계존속·직계비속·기타친족에게서 받은 재산은 관계별 한도 안에서 증여세 과세가액에서 공제됩니다. 한도는 한 번 받을 때마다 새로 생기는 것이 아니라 <strong>10년간 합산한 누계</strong>입니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>2026년 기준 증여재산공제 한도 (10년 합산)</caption>
+        <thead><tr><th scope="col">증여자</th><th scope="col">한도</th><th scope="col">비고</th></tr></thead>
+        <tbody>
+          <tr><td>배우자</td><td>6억 원</td><td>법률혼만(사실혼 제외)</td></tr>
+          <tr><td>직계존속</td><td>5천만 원</td><td>미성년 수증자는 2천만 원, 계부·계모 포함</td></tr>
+          <tr><td>직계비속</td><td>5천만 원</td><td>자녀·손자녀 등</td></tr>
+          <tr><td>기타친족</td><td>1천만 원</td><td>4촌 이내 혈족·3촌 이내 인척</td></tr>
+          <tr><td>그 외</td><td>없음</td><td>전액 과세</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>공제는 <strong>증여자 그룹별</strong>입니다. 아버지와 어머니가 각각 5천만 원씩 주면 1억 원이 공제된다고 오해하기 쉽지만, 직계존속 그룹 전체에서 10년간 5천만 원(미성년 2천만 원)입니다. 반대로 자녀가 부모에게 주는 경우는 직계비속 그룹에서 부모 각자의 수증자 기준으로 따로 계산됩니다.</p>
+    <p>혼인신고일 전후 2년 이내, 또는 자녀의 출생·입양 후 2년 이내에 직계존속에게 받은 재산은 위 공제와 <strong>별도로 1억 원</strong>을 더 공제합니다(통산 1억 원).</p>
+
+    <h3>2. 세율과 신고세액공제</h3>
+    <span class="formula">산출세액 = 과세표준 × 세율 − 누진공제</span>
+    <p>과세표준 1억 원 이하 10%, 5억 원 이하 20%, 10억 원 이하 30%, 30억 원 이하 40%, 30억 원 초과 50%의 누진세율이 적용됩니다. 세대를 건너뛴 증여(조부모 → 손자녀)는 산출세액의 <strong>30%(미성년 수혜자는 40%)</strong>가 할증되고, 기한 내 신고하면 산출세액의 <strong>3%</strong>를 신고세액공제로 빼줍니다. 과세표준이 50만 원 미만이면 세금을 부과하지 않습니다.</p>
+    <p>신고기한은 <strong>증여받은 날이 속하는 달의 말일부터 3개월</strong>입니다. 기한을 넘기면 무신고가산세 20%(부정행위는 40%)와 납부지연가산세가 붙고, 3% 신고세액공제도 받지 못합니다. 세액이 1천만 원을 넘으면 2개월 이내 분납, 2천만 원을 넘으면 연부연납 제도를 쓸 수 있습니다.</p>
+
+    <h3>3. 가족 간 차용증과 적정이자율 4.6%</h3>
+    <p>금전을 무이자 또는 적정이자율보다 낮은 이자로 빌리면, <strong>적정이자율로 계산한 이자와 실제 이자의 차액</strong>이 증여재산가액이 됩니다(상속세 및 증여세법 제41조의4). 이 차액이 <strong>연 1,000만 원 미만</strong>이면 과세하지 않습니다.</p>
+    <span class="formula">증여재산가액 = 차용금액 × (적정이자율 − 실제 이자율)</span>
+    <p>2026년 적정이자율 4.6%로 계산한 연 이자가 1,000만 원이 되는 금액은 <strong>약 2억 1,739만 원</strong>이고, 국세청은 이를 <strong>2억 1,700만 원</strong>으로 안내합니다. 이 금액은 ‘원금에 대한 비과세 한도’가 아니라 <strong>이자에 대한 과세기준을 역산한 값</strong>입니다. 차액이 1,000만 원을 넘으면 차액 전체가 증여재산가액이 되고, 1,000만 원을 뺀 나머지만 과세되는 것이 아닙니다.</p>
+
+    <h3>4. 자주 묻는 질문</h3>
+    <details>
+      <summary>부모가 각각 5천만 원씩 주면 1억까지 공제되나요?</summary>
+      <div class="body"><p>아닙니다. 직계존속 그룹에서 수증자 기준 10년간 5천만 원(미성년 2천만 원)이 한도입니다. 아버지·어머니·조부모가 모두 줘도 합쳐 5천만 원입니다. 다만 혼인·출산 공제 1억 원은 별도로 더 받을 수 있어, 결혼 자금으로는 1억 5천만 원까지 세금 없이 받을 수 있습니다.</p></div>
+    </details>
+    <details>
+      <summary>10년이 지나면 한도가 다시 생기나요?</summary>
+      <div class="body"><p>네. 10년 합산이므로 마지막 증여일로부터 10년이 지나면 그 전 증여는 합산에서 빠지고 한도가 다시 채워집니다. 그래서 10년 단위로 나눠 증여하는 계획을 세웁니다. 다만 세대를 건너뛴 증여는 할증이 붙고, 증여 후 10년 안에 증여자가 사망하면 상속재산에 합산될 수 있습니다.</p></div>
+    </details>
+    <details>
+      <summary>증여세를 대신 내주면 어떻게 되나요?</summary>
+      <div class="body"><p>증여자가 수증자 대신 세금을 내면 그 세액도 증여재산가액에 포함됩니다. 세금을 포함한 금액이 다시 과세 대상이 되므로 ‘증여세 포함 계산’이 필요합니다. 홈택스 신고 화면에도 ‘증여세 포함 계산하기’ 기능이 있습니다.</p></div>
+    </details>
+    <details>
+      <summary>차용증만 쓰면 증여세를 피할 수 있나요?</summary>
+      <div class="body"><p>아닙니다. 양식에 맞춘 차용증은 형식일 뿐이고, 국세청은 상환능력·적법한 차용증·실제 상환내역을 함께 봅니다. 무이자라면 적정이자율 4.6%와의 차액이 연 1,000만 원 미만이어야 이자에 대한 증여세가 없고, 원금을 갚지 않으면 증여로 판단될 수 있습니다.</p></div>
+    </details>
+    <details>
+      <summary>생활비·교육비도 증여세가 붙나요?</summary>
+      <div class="body"><p>사회통념상 인정되는 피부양자의 생활비와 교육비는 비과세입니다. 다만 고액의 유학비·재산 형성에 쓰이는 자금, 명의만 바꾼 예금은 증여로 판단될 수 있습니다. 판단 기준은 금액의 크기와 사용 목적, 수증자의 소득 수준입니다.</p></div>
+    </details>
+    <details>
+      <summary>현금 증여도 신고해야 하나요?</summary>
+      <div class="body"><p>공제 한도 안이라 세금이 0원이어도, 10년 합산 관리와 자금 출처 소명을 위해 신고해 두는 것이 안전합니다. 신고하면 향후 매수 자금 출처 소명 자료로도 쓰입니다. 홈택스에서 ‘현금 증여 간편신고’로 처리할 수 있습니다.</p></div>
+    </details>
+
+    <h2 style="margin-top:22px;">한계와 면책</h2>
+    <p>이 계산기는 공개된 법령·국세청 안내를 바탕으로 한 <strong>추정</strong>입니다. 실제 세액은 재산 평가(시가·감정가·보충적 평가), 채무 인수, 10년 내 합산 대상 증여, 세대생략 여부, 비과세·과세가액 불산입, 감정평가 수수료, 분납·연부연납 이자에 따라 달라집니다. 이 계산기는 현금 증여와 단순한 공제 구조를 전제로 하며, 부동산·주식·가업승계 등은 평가 방식이 달라 별도 검토가 필요합니다. 신고 전에 홈택스 모의계산과 세무 전문가 확인을 받으세요.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer">
+      <strong>면책 안내</strong> — 이 페이지는 참고용 계산기이며 세무 자문이 아닙니다. 공제 한도·세율·적정이자율은 법령과 고시에 따라 달라질 수 있고, 개별 사안의 판단은 재산 평가와 사실관계에 따릅니다. 신고 전 국세청 홈택스와 세무 전문가 확인을 받으세요.
+    </p>
+    <div class="meta">
+      <span>© 2026 증여세·차용증 계산기 · 증여재산공제 · 적정이자율 · 문의 <a href="mailto:contact@yunhaer.com">contact@yunhaer.com</a></span>
+      <span><a href="./privacy.html">개인정보처리방침</a> · <a href="#calc">맨 위로</a></span>
+    </div>
+    <div class="links">
+      함께 쓰는 계산기 — <a href="https://yunhaer.com/" rel="noopener">전체 도구 모음</a> · <a href="https://yunhaer.com/stock-calc/" rel="noopener">주식 평단가·양도세</a> · <a href="https://yunhaer.com/dilution-sim/" rel="noopener">CB·유상증자 희석</a> · <a href="https://yunhaer.com/kosdaq-risk-calc/" rel="noopener">코스닥 리스크</a> · <a href="https://yunhaer.com/dividend-etf-calc/" rel="noopener">월배당 ETF·건보료</a> · <a href="https://yunhaer.com/jeonse-safety-calc/" rel="noopener">전월세 전환율·깡통전세</a> · <a href="https://yunhaer.com/health-tax-break-even/" rel="noopener">건보료·종소세 손익분기</a> · <a href="https://yunhaer.com/salary-severance-kit/" rel="noopener">연봉 실수령·퇴직금·실업급여</a> · <a href="https://yunhaer.com/year-end-tax-calc/" rel="noopener">연말정산 카드공제·황금비율</a> · <a href="https://yunhaer.com/loan-switch-calc/" rel="noopener">대출 갈아타기·중도상환수수료</a> · <a href="https://yunhaer.com/legal-claims-kit/" rel="noopener">미수금·인지대·내용증명</a> · <a href="https://yunhaer.com/image-tools/" rel="noopener">이미지 압축·리사이즈</a> · <a href="https://yunhaer.com/ai-upscaler/" rel="noopener">AI 화질 업스케일러</a> · <a href="https://yunhaer.com/pdf-tools/" rel="noopener">PDF 보안 도구</a> · <a href="https://yunhaer.com/thumb-maker/" rel="noopener">썸네일 제작기</a> · <a href="https://yunhaer.com/qr-studio/" rel="noopener">QR 코드 스튜디오</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ================= 계산 로직 (UI와 분리) ================= */
+  /* CORE:START */
+  var YEAR = 2026;
+  var DEDUCT = {
+    spouse: 600000000,
+    ancestor: 50000000,
+    ancestorMinor: 20000000,
+    descendant: 50000000,
+    other: 10000000,
+    none: 0
+  };
+  var MARRIAGE_CAP = 100000000;      /* 혼인·출산 공제 통산 1억 */
+  var RATES = [[100000000, 0.10, 0], [500000000, 0.20, 10000000], [1000000000, 0.30, 60000000],
+               [3000000000, 0.40, 160000000], [Infinity, 0.50, 460000000]];
+  var REPORT_CREDIT = 0.03;
+  var SKIP_ADULT = 0.30, SKIP_MINOR = 0.40;
+  var MIN_TAXABLE = 500000;          /* 과세표준 50만 원 미만은 부과하지 않음 */
+  var FAIR_RATE = 0.046;             /* 2026년 적정이자율 */
+  var LOAN_THRESHOLD = 10000000;     /* 이자 차액 연 1,000만 원 */
+
+  function deductionLimit(relation, minor) {
+    if (relation === "ancestor") return minor ? DEDUCT.ancestorMinor : DEDUCT.ancestor;
+    return DEDUCT[relation] != null ? DEDUCT[relation] : 0;
+  }
+  function bracketOf(base) {
+    for (var i = 0; i < RATES.length; i++) {
+      if (base <= RATES[i][0]) return { rate: RATES[i][1], deduct: RATES[i][2], cap: RATES[i][0] };
+    }
+    return { rate: 0.5, deduct: 460000000, cap: Infinity };
+  }
+  function calcTax(base) {
+    if (base < MIN_TAXABLE) return 0;
+    var b = bracketOf(base);
+    return Math.max(0, base * b.rate - b.deduct);
+  }
+
+  function giftTax(input) {
+    var amount = Math.max(0, input.amount || 0);
+    var debt = Math.min(Math.max(0, input.debt || 0), amount);
+    var taxableAmount = Math.max(0, amount - debt);          /* 증여세 과세가액 */
+    var limit = deductionLimit(input.relation, input.minor === "minor");
+    var used = Math.max(0, input.used || 0);
+    var remain = Math.max(0, limit - used);
+    var usedMarry = Math.max(0, input.usedMarry || 0);
+    var marryRoom = Math.max(0, MARRIAGE_CAP - usedMarry);
+    var marry = input.marry ? Math.min(marryRoom, taxableAmount) : 0;
+    var deduct = Math.min(remain, Math.max(0, taxableAmount - marry));
+    var base = Math.max(0, taxableAmount - deduct - marry);
+    var calc = calcTax(base);
+    var skipRate = input.genSkip ? (input.minor === "minor" ? SKIP_MINOR : SKIP_ADULT) : 0;
+    var skip = calc * skipRate;
+    var beforeCredit = calc + skip;
+    var credit = beforeCredit * REPORT_CREDIT;
+    var finalTax = Math.max(0, beforeCredit - credit);
+    var b = bracketOf(base);
+    return {
+      amount: amount, debt: debt, taxableAmount: taxableAmount, limit: limit, used: used, remain: remain,
+      marry: marry, marryRoom: marryRoom, deduct: deduct, base: base, calc: calc, rate: b.rate,
+      deductRate: b.deduct, skipRate: skipRate, skip: skip, credit: credit, finalTax: finalTax,
+      effRate: amount > 0 ? finalTax / amount : 0,
+      overLimit: Math.max(0, base),
+      noTax: base < MIN_TAXABLE
+    };
+  }
+
+  /* 10년 합산 한도 현황 */
+  function limitStatus(relation, minor, used, usedMarry) {
+    var limit = deductionLimit(relation, minor === "minor");
+    var remain = Math.max(0, limit - Math.max(0, used || 0));
+    var marryRoom = Math.max(0, MARRIAGE_CAP - Math.max(0, usedMarry || 0));
+    return { limit: limit, remain: remain, marryRoom: marryRoom, room: remain + marryRoom };
+  }
+
+  /* 차용증: 이자 차액과 안전 한도 */
+  function loanAnalysis(input) {
+    var amount = Math.max(0, input.amount || 0);
+    var rate = Math.max(0, input.rate || 0) / 100;
+    var fair = Math.max(0, (input.fair != null ? input.fair : FAIR_RATE * 100)) / 100;
+    var years = Math.max(1, input.years || 1);
+    var fairInt = amount * fair;
+    var realInt = amount * rate;
+    var diff = Math.max(0, fairInt - realInt);
+    var safeAmount = fair > 0 ? LOAN_THRESHOLD / fair : 0;
+    return {
+      fairInt: fairInt, realInt: realInt, diff: diff, diffTotal: diff * years,
+      safeAmount: safeAmount, room: safeAmount - amount,
+      taxable: diff >= LOAN_THRESHOLD,
+      years: years, fair: fair, rate: rate
+    };
+  }
+  /* CORE:END */
+
+  /* ================= 화면 ================= */
+  var $ = function (id) { return document.getElementById(id); };
+  function comma(n) {
+    var v = Math.round((n || 0) * 100) / 100;
+    var p = String(v).split(".");
+    p[0] = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return p.join(".");
+  }
+  function won(n) { return comma(Math.round(n || 0)) + "원"; }
+  function wonShort(n) {
+    n = Math.round(n || 0);
+    var a = Math.abs(n);
+    if (a >= 100000000) return comma(Math.round(n / 1000000) / 100) + "억";
+    if (a >= 10000) return comma(Math.round(n / 10000)) + "만";
+    return comma(n);
+  }
+  function pct(v, d) {
+    d = (d == null ? 2 : d);
+    var f = Math.pow(10, d);
+    return (Math.round((v || 0) * f) / f).toFixed(d) + "%";
+  }
+  function num(el, fallback) {
+    var v = parseFloat(String(el && el.value != null ? el.value : "").replace(/[^0-9.-]/g, ""));
+    return isFinite(v) ? v : (fallback || 0);
+  }
+  function bindMoney(el) {
+    if (!el) return;
+    el.addEventListener("input", function () {
+      var raw = el.value.replace(/[^0-9]/g, "");
+      if (raw === "") return;
+      var v = parseInt(raw, 10);
+      if (v > 10000000000000) v = 10000000000000;
+      el.value = comma(v);
+    });
+  }
+  function setStat(id, cls, text, sub) {
+    var el = $(id);
+    if (!el) return;
+    el.className = "status" + (cls ? " status--" + cls : "");
+    var t = $(id + "-text"), s = $(id + "-sub");
+    if (t) t.textContent = text;
+    if (s) s.textContent = sub || "";
+  }
+  function relationName(r, minor) {
+    if (r === "ancestor") return minor ? "직계존속 → 미성년" : "직계존속";
+    if (r === "descendant") return "직계비속";
+    if (r === "spouse") return "배우자";
+    if (r === "other") return "기타친족";
+    return "그 외";
+  }
+
+  function readGift() {
+    return {
+      relation: $("sel-relation").value,
+      minor: $("sel-minor").value,
+      amount: num($("in-amount")),
+      debt: num($("in-debt")),
+      used: num($("in-used")),
+      usedMarry: num($("in-used-marry")),
+      marry: $("chk-marry").checked,
+      genSkip: $("chk-skip").checked
+    };
+  }
+
+  function renderGift() {
+    var i = readGift();
+    var g = giftTax(i);
+
+    $("out-tax").textContent = won(g.finalTax);
+    $("out-effrate").textContent = "실효세율 " + pct(g.effRate * 100, 2) + " (증여액 대비)";
+    $("out-base-amount").textContent = won(g.taxableAmount) + (g.debt > 0 ? " (채무 " + wonShort(g.debt) + "원 차감)" : "");
+    $("out-deduct-limit").textContent = won(g.limit) + " · 남은 " + won(g.remain);
+    $("out-deduct").textContent = won(g.deduct);
+    $("out-marry").textContent = i.marry ? won(g.marry) + " (남은 " + wonShort(g.marryRoom) + "원)" : "해당 없음";
+    $("out-taxbase").textContent = won(g.base);
+    $("out-rate").textContent = g.base > 0 ? pct(g.rate * 100, 0) + " (누진공제 " + wonShort(g.deductRate) + "원)" : "—";
+    $("out-calc").textContent = won(g.calc);
+    $("out-skip").textContent = g.skipRate > 0 ? "+" + won(g.skip) + " (" + pct(g.skipRate * 100, 0) + ")" : "해당 없음";
+    $("out-credit").textContent = "−" + won(g.credit);
+    $("out-final").textContent = won(g.finalTax);
+
+    if (g.finalTax <= 0) {
+      setStat("st-gift", "ok", "증여세 0원",
+        "공제 한도 안입니다. 신고만 해 두면 10년 합산 관리에 도움이 됩니다");
+    } else if (g.base < 100000000) {
+      setStat("st-gift", "warn", "10% 구간 · " + won(g.finalTax), "신고기한은 증여일이 속한 달의 말일부터 3개월입니다");
+    } else {
+      setStat("st-gift", "danger", "누진 " + pct(g.rate * 100, 0) + " 구간", "납부할 세액 " + won(g.finalTax) + " · 분납·연부연납을 검토하세요");
+    }
+
+    var tb = $("out-rate-table");
+    tb.innerHTML = "";
+    [[100000000, "10%", "—"], [500000000, "20%", "1,000만"], [1000000000, "30%", "6,000만"],
+     [3000000000, "40%", "1억 6,000만"], [Infinity, "50%", "4억 6,000만"]].forEach(function (r) {
+      var tr = document.createElement("tr");
+      if (g.base > 0 && g.base <= r[0] && (r[0] === 100000000 ? g.base <= 100000000 : true)) {
+        var prev = r[0] === 500000000 ? 100000000 : r[0] === 1000000000 ? 500000000 : r[0] === 3000000000 ? 1000000000 : r[0] === 100000000 ? 0 : 3000000000;
+        if (g.base > prev) tr.className = "is-mark";
+      }
+      tr.innerHTML = "<td>" + (r[0] === Infinity ? "30억 원 초과" : wonShort(r[0]) + "원 이하") + "</td><td>" + r[1] + "</td><td>" + r[2] + " 원</td>";
+      tb.appendChild(tr);
+    });
+
+    var notes = [];
+    if (g.deduct < g.taxableAmount && !i.marry) notes.push("공제 한도를 넘은 " + won(Math.min(g.base, g.taxableAmount - g.deduct)) + "에 세금이 붙습니다.");
+    if (i.used > 0) notes.push("10년 내 이미 받은 공제 " + wonShort(i.used) + "원을 차감해 남은 한도 " + wonShort(g.remain) + "원만 적용했습니다.");
+    if (i.marry && g.marry > 0) notes.push("혼인·출산 공제로 " + won(g.marry) + "을 추가 공제했습니다(통산 1억 한도).");
+    if (i.genSkip) notes.push("세대생략 할증 " + pct(g.skipRate * 100, 0) + "가 산출세액에 붙었습니다.");
+    notes.push("신고기한(" + "증여일이 속한 달의 말일부터 3개월) 안에 신고하면 산출세액의 3%를 공제받습니다.");
+    $("out-gift-note").innerHTML = "<strong>해석</strong> — " + notes.join(" ");
+  }
+
+  function renderLimit() {
+    var relation = $("sel-l-relation").value;
+    var minor = $("sel-l-minor").value;
+    var used = num($("in-l-used"));
+    var usedMarry = num($("in-l-marry"));
+    var s = limitStatus(relation, minor, used, usedMarry);
+
+    $("out-l-room").textContent = won(s.room);
+    $("out-l-chip").textContent = "증여재산공제 " + wonShort(s.remain) + "원 + 혼인·출산 " + wonShort(s.marryRoom) + "원";
+    $("out-l-table").innerHTML = "";
+    var tb = $("out-l-table");
+    [["배우자", DEDUCT.spouse], ["직계존속 (성년)", DEDUCT.ancestor], ["직계존속 (미성년)", DEDUCT.ancestorMinor],
+     ["직계비속", DEDUCT.descendant], ["기타친족", DEDUCT.other]].forEach(function (r) {
+      var tr = document.createElement("tr");
+      var mine = (r[0].indexOf("배우자") === 0 && relation === "spouse") ||
+        (r[0].indexOf("직계존속 (성년)") === 0 && relation === "ancestor" && minor === "adult") ||
+        (r[0].indexOf("직계존속 (미성년)") === 0 && relation === "ancestor" && minor === "minor") ||
+        (r[0].indexOf("직계비속") === 0 && relation === "descendant") ||
+        (r[0].indexOf("기타친족") === 0 && relation === "other");
+      if (mine) tr.className = "is-mark";
+      tr.innerHTML = "<td>" + r[0] + "</td><td>" + won(r[1]) + "</td>";
+      tb.appendChild(tr);
+    });
+
+    var cards = [
+      ["남은 증여재산공제", s.remain, "지금 바로 세금 없이 줄 수 있는 금액"],
+      ["남은 혼인·출산 공제", s.marryRoom, "혼인신고일 전후 2년·출생 후 2년 이내"],
+      ["합계", s.room, "두 공제를 함께 쓸 때"]
+    ];
+    var host = $("out-l-cards");
+    host.innerHTML = "";
+    cards.forEach(function (c) {
+      var div = document.createElement("div");
+      div.className = "item";
+      div.innerHTML = '<div class="head"><b>' + c[0] + '</b><span class="num">' + won(c[1]) + "</span></div>" +
+        '<div class="desc">' + c[2] + "</div>";
+      host.appendChild(div);
+    });
+
+    if (s.remain <= 0) {
+      setStat("st-limit", "warn", "증여재산공제를 모두 썼습니다",
+        "10년이 지나야 한도가 다시 채워집니다. 혼인·출산 공제 " + wonShort(s.marryRoom) + "원은 남아 있습니다");
+    } else if (s.room >= 100000000) {
+      setStat("st-limit", "ok", "여유가 있습니다",
+        "세금 없이 " + wonShort(s.room) + "원까지 증여할 수 있습니다");
+    } else {
+      setStat("st-limit", "", "한도 " + won(s.remain) + " 남음", "초과분부터 누진세율이 적용됩니다");
+    }
+
+    var t2 = $("out-l-tax");
+    t2.innerHTML = "";
+    [s.room, s.room + 50000000, s.room + 100000000, s.room + 300000000].forEach(function (amount) {
+      var g = giftTax({ relation: relation, minor: minor, amount: amount, debt: 0, used: used, usedMarry: usedMarry, marry: false, genSkip: false });
+      var tr = document.createElement("tr");
+      if (amount === s.room) tr.className = "is-total";
+      tr.innerHTML = "<td>" + wonShort(amount) + "원</td><td>" + wonShort(g.base) + "원</td><td>" + won(g.finalTax) + "</td><td>" + pct(g.effRate * 100, 2) + "</td>";
+      t2.appendChild(tr);
+    });
+
+    $("out-l-note").innerHTML = "<strong>해석</strong> — 한도는 10년간 합산이라, 마지막 증여일로부터 10년이 지나면 그 전 증여가 빠지면서 한도가 다시 채워집니다. 그래서 큰 금액은 10년 단위로 나눠 증여하는 계획을 세웁니다." +
+      (relation === "ancestor" ? " 직계존속은 부모·조부모가 모두 줘도 이 한도 하나로 합산됩니다." : "");
+  }
+
+  function readLoan() {
+    return {
+      amount: num($("in-l-amount")),
+      rate: num($("in-l-rate")),
+      years: num($("in-l-years"), 1),
+      fair: num($("in-l-fair"), 4.6)
+    };
+  }
+
+  function renderLoan() {
+    var i = readLoan();
+    var a = loanAnalysis(i);
+
+    $("out-loan-gift").textContent = won(a.diff);
+    $("out-loan-chip").textContent = a.taxable ? "연 1,000만 원 이상 · 과세" : "연 1,000만 원 미만 · 비과세";
+    $("out-fair-int").textContent = won(a.fairInt) + " (" + pct(a.fair * 100) + ")";
+    $("out-real-int").textContent = won(a.realInt) + " (" + pct(a.rate * 100) + ")";
+    $("out-diff").textContent = won(a.diff);
+    $("out-diff-total").textContent = won(a.diffTotal) + " (" + a.years + "년)";
+    $("out-safe").textContent = wonShort(a.safeAmount) + "원 (약 " + wonShort(a.safeAmount) + ")";
+    $("out-room").textContent = a.room >= 0 ? won(a.room) : "−" + won(-a.room) + " 초과";
+    var estTax = a.taxable ? calcTax(a.diff) : 0;
+    $("out-loan-tax").textContent = a.taxable ? won(estTax * 0.97) : "0원 (비과세)";
+
+    if (a.diff <= 0) {
+      setStat("st-loan", "ok", "증여재산가액 0원", "적정이자율 이상의 이자를 받고 있어 문제가 없습니다");
+    } else if (!a.taxable) {
+      setStat("st-loan", "ok", "비과세 범위입니다",
+        "이자 차액 " + won(a.diff) + "이 연 1,000만 원 미만입니다");
+    } else {
+      setStat("st-loan", "danger", "증여세 과세 대상",
+        "이자 차액 전체 " + won(a.diff) + "이 증여재산가액이 됩니다(1,000만 원을 빼는 것이 아닙니다)");
+    }
+
+    var tb = $("out-loan-table");
+    tb.innerHTML = "";
+    [100000000, 200000000, 217000000, 300000000, 500000000].forEach(function (amt) {
+      var d = amt * a.fair;
+      var tr = document.createElement("tr");
+      if (Math.abs(amt - i.amount) < 1000000) tr.className = "is-mark";
+      tr.innerHTML = "<td>" + wonShort(amt) + "원" + (amt === 217000000 ? " (안전 한도)" : "") + "</td><td>" + won(d) + "</td><td>" +
+        (d >= LOAN_THRESHOLD ? '<span class="tag tag--danger">과세</span>' : '<span class="tag tag--ok">비과세</span>') + "</td>";
+      tb.appendChild(tr);
+    });
+
+    var notes = [];
+    if (a.room < 0) notes.push("안전 한도를 " + won(-a.room) + " 넘었습니다. 이자 차액 전액이 증여재산가액이 되고, 증여재산공제·10년 합산에 따라 실제 세액이 정해집니다.");
+    if (i.rate > 0 && i.rate < i.fair) notes.push("약정 이자율이 적정이자율보다 낮아 차액이 발생합니다. 이자를 4.6%로 올리면 과세 문제가 사라집니다.");
+    if (a.diff === 0 && i.rate >= i.fair) notes.push("적정이자율 이상을 받고 있으므로 이자에 대한 증여 문제가 없습니다. 다만 원금 상환 기록은 남기세요.");
+    notes.push("무이자 안전 한도는 ‘원금 비과세’가 아니라 이자 과세기준(연 1,000만 원)을 역산한 값입니다. 정확히는 " + won(a.safeAmount) + "입니다.");
+    $("out-loan-note").innerHTML = "<strong>해석</strong> — " + notes.join(" ");
+  }
+
+  function applyPresetGift(kind) {
+    if (kind === "car") {
+      $("sel-relation").value = "ancestor"; $("sel-minor").value = "adult";
+      $("in-amount").value = comma(50000000); $("in-debt").value = comma(0);
+      $("in-used").value = comma(0); $("in-used-marry").value = comma(0);
+      $("chk-marry").checked = false; $("chk-skip").checked = false;
+    } else if (kind === "house") {
+      $("sel-relation").value = "ancestor"; $("sel-minor").value = "adult";
+      $("in-amount").value = comma(200000000); $("in-debt").value = comma(0);
+      $("in-used").value = comma(50000000); $("in-used-marry").value = comma(0);
+      $("chk-marry").checked = true; $("chk-skip").checked = false;
+    } else {
+      $("sel-relation").value = "spouse"; $("sel-minor").value = "adult";
+      $("in-amount").value = comma(700000000); $("in-debt").value = comma(0);
+      $("in-used").value = comma(0); $("in-used-marry").value = comma(0);
+      $("chk-marry").checked = false; $("chk-skip").checked = false;
+    }
+    renderGift();
+  }
+  function applyPresetLoan(kind) {
+    if (kind === "two") { $("in-l-amount").value = comma(200000000); $("in-l-rate").value = "0"; $("in-l-years").value = "1"; }
+    else if (kind === "three") { $("in-l-amount").value = comma(300000000); $("in-l-rate").value = "0"; $("in-l-years").value = "1"; }
+    else { $("in-l-amount").value = comma(500000000); $("in-l-rate").value = "2"; $("in-l-years").value = "1"; }
+    renderLoan();
+  }
+
+  function initTabs() {
+    var tabs = document.querySelectorAll('[role="tab"]');
+    Array.prototype.forEach.call(tabs, function (btn) {
+      btn.addEventListener("click", function () {
+        Array.prototype.forEach.call(tabs, function (b) {
+          var on = b === btn;
+          b.setAttribute("aria-selected", on ? "true" : "false");
+          var panel = document.getElementById(b.getAttribute("aria-controls"));
+          if (panel) panel.classList.toggle("is-active", on);
+        });
+        if (btn.id === "tab-limit") renderLimit();
+        if (btn.id === "tab-loan") renderLoan();
+      });
+      btn.addEventListener("keydown", function (e) {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        var list = Array.prototype.slice.call(tabs);
+        var i = list.indexOf(btn);
+        var next = list[(i + (e.key === "ArrowRight" ? 1 : list.length - 1)) % list.length];
+        next.focus(); next.click();
+      });
+    });
+  }
+
+  function renderAll() {
+    renderGift();
+    renderLimit();
+    renderLoan();
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    ["in-amount", "in-debt", "in-used", "in-used-marry", "in-l-used", "in-l-marry", "in-l-amount"].forEach(function (id) {
+      var el = $(id);
+      if (el) { bindMoney(el); el.addEventListener("input", renderAll); }
+    });
+    ["in-l-rate", "in-l-years", "in-l-fair"].forEach(function (id) {
+      if ($(id)) $(id).addEventListener("input", renderAll);
+    });
+    ["sel-relation", "sel-minor", "sel-l-relation", "sel-l-minor", "chk-marry", "chk-skip"].forEach(function (id) {
+      if ($(id)) $(id).addEventListener("change", renderAll);
+    });
+    document.querySelectorAll("[data-preset]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var kind = b.getAttribute("data-preset");
+        var panel = b.closest ? b.closest(".panel") : null;
+        var pid = panel ? panel.id : "";
+        if (pid === "panel-gift") applyPresetGift(kind);
+        else if (pid === "panel-loan") applyPresetLoan(kind);
+      });
+    });
+    initTabs();
+    renderAll();
+  });
+})();
+</script>
+
+</body>
+</html>
